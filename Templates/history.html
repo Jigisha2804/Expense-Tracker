@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense History</title>
+</head>
+<body>
+<div class ="container">
+    <h1>Expense History</h1>
+    <table border="1">
+        <tr>
+            <th>Amount</th>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Date</th>
+        </tr>
+        {% for expense in expenses %}
+        <tr>
+            <td>{{ expense[1] }}</td>
+            <td>{{ expense[2] }}</td>
+            <td>{{ expense[3] }}</td>
+            <td>{{ expense[4] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <form method="POST" action="/history">
+    <label for="start_date">Start Date:</label>
+    <input type="date" id="start_date" name="start_date" required>
+    <label for="end_date">End Date:</label>
+    <input type="date" id="end_date" name="end_date" required>
+    <button type="submit">Filter</button>
+</form>
+    <form method="POST" action="/history">
+    <input type="text" name="search" placeholder="Search by category or description">
+    <button type="submit">Search </button>
+</form>
+    <br><a href="{{ url_for('export') }}" class="button"><button type="submit">Download CSV</button></a>
+    <a href="/"><button type="submit">Back to Home</button></a>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </div>
+</body>
+
+</html>
+

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+<div class ="container">
+    <h1>Dashboard</h1>
+    <p>Total Expenses: {{ total }}</p>
+    <h2>Expense Distribution</h2>
+    <h3>Expenses by Category:</h3>
+    <ul>
+        {% for category, amount in by_category %}
+        <li>{{ category }}: {{ amount }}</li>
+        {% endfor %}
+    </ul>
+    <h4>Expense Distribution by Category</h4>
+     <img src="{{ url_for('chart') }}" alt="Expense Chart">
+    <div class ="insights">
+    <h3>Total Spent: ₹{{ total or 0 }}</h3>
+    <h3>Highest Expense: ₹{{ max_expense or 0 }}</h3>
+    <h3>Average Expense: ₹{{ avg_expense or 0 }}</h3>
+     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </div>
+  <br>  <a href="/"><button type="submit">Back to Home</button></a>
+</div>
+
+</body>
+
+</html>

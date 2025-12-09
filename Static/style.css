@@ -1,0 +1,191 @@
+/* Aesthetic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif; /* Aesthetic, modern font */
+}
+
+/* Background */
+body {
+    background-color: #FDF5F5; /* Soft pink background */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    cursor: url('path/to/your-cursor-icon.png'), auto;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 800px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 20px 30px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+    overflow: hidden;
+}
+
+/* Header */
+header {
+    background-color: #FFDFDF; /* Subtle pastel pink */
+    padding: 15px 0;
+    text-align: center;
+    color: #4A4A4A;
+    font-size: 2em;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: 10px;
+    box-shadow: 0px 8px 20px rgba(255, 223, 223, 0.5);
+}
+
+/* Buttons */
+button {
+    background-color: #A7D8DE; /* Pastel blue */
+    color: #333;
+    padding: 10px 25px;
+    font-size: 1em;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0px 4px 10px rgba(167, 216, 222, 0.4);
+}
+.button, .icon {
+    transition: transform 0.3s ease;
+}
+.button:hover, .icon:hover {
+    transform: scale(1.1);
+}
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input[type="text"], input[type="number"], select, textarea {
+    padding: 12px 15px;
+    font-size: 1em;
+    border: 1px solid #E0E0E0;
+    border-radius: 10px;
+    background-color: #FFF8F8; /* Soft pink background */
+    outline: none;
+    transition: box-shadow 0.2s;
+}
+
+input[type="text"]:focus, input[type="number"]:focus, select:focus, textarea:focus {
+    box-shadow: 0px 0px 8px rgba(255, 175, 175, 0.3);
+}
+
+label {
+    font-weight: 500;
+    color: #666;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    font-size: 0.9em;
+}
+
+th {
+    background-color: #FFDFDF;
+    color: #4A4A4A;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #F7F7F7;
+}
+
+tr:hover {
+    background-color: #FFEBEB;
+}
+
+/* Chart Title */
+h2 {
+    color: #FF91AF; /* Soft pink accent */
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* General page styling */
+body {
+    background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+    font-family: "Poppins", sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+}
+
+/* Centering content */
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 20px;
+}
+
+/* Styling for the insights section */
+.insights {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #ffe3ed; /* Pastel pink */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: #333;
+    font-size: 18px;
+}
+
+/* Styling for the chart and insights alignment */
+.chart {
+    max-width: 500px;
+}
+
+/* Links styling */
+a {
+    color: #a6b8ff; /* Pastel blue */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #FFDFDF;
+    color: #4A4A4A;
+    border-radius: 0 0 10px 10px;
+    font-size: 0.9em;
+    box-shadow: 0px 8px 20px rgba(255, 223, 223, 0.5);
+    margin-top: 20px;
+}
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ffd1dc;
+}
